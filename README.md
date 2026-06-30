@@ -2,7 +2,7 @@
 
 # Shubham Patel
 
-**Aspiring Machine Learning • Transformers • Working on DeepLearning • LLMs • Learning State of the Art Technologies**
+**Computer Science Undergraduate • Transformers • Diffusion Models • Deep Learning**
 
 I build models from first principles — implement papers, debug training, and optimize GPU throughput. 
   learn deeply → build real things → share.
@@ -17,22 +17,41 @@ I build models from first principles — implement papers, debug training, and o
 
 ## Focus
 
-- **Transformers / Attention** (encoder–decoder, masking, decoding, training dynamics)
-- **Training engineering** (mixed precision, overflow debugging, schedulers, stability)
-- **Performance** (tokens/sec, batching, GPU utilization: T4 vs A100)
+- **Transformers / Attention** (encoder–decoder, masking, multi-head attention, cross-attention)
+- **Training engineering** (experiment tracking, checkpointing, validation pipelines)
+- **Performance** (GPU training on A100, measuring BLEU/perplexity, not vibes)
 - **Clean implementations** (readable code, reproducible training)
 
 ---
 
 ## Featured Project
 
-### Transformer from Scratch — English → Hindi
-Encoder–Decoder Transformer (Vaswani et al., 2017), built end-to-end in PyTorch.  
-Includes masking, multi-head attention, label smoothing, warmup scheduling, inference decoding.
+### Transformer from Scratch — Hindi → English
 
-- Trained on **A100**
+Encoder–Decoder Transformer (Vaswani et al., 2017), built end-to-end in PyTorch.  
+Includes multi-head attention, positional encoding, cross-attention, and masking.
+
+- Trained on the IITB English–Hindi dataset (~1.6M parallel sentences)
+- **BLEU: 44 · Perplexity: 22.09**, in ~45 minutes on an **A100**
 - Goal: correctness + clarity + engineering discipline
 
+### Denoising Diffusion Probabilistic Model (DDPM)
+
+Forward diffusion and reverse denoising process for generative image modeling.
+
+- UNet-based architecture for noise prediction across diffusion timesteps
+- Iterative sampling pipeline for image generation from Gaussian noise
+- Deployed as an inference service with FastAPI, containerized with Docker
+
+### Resume Analyzer and AI-Powered Job Matching Platform
+
+Distributed microservice-based platform for automated resume analysis and job recommendations.
+
+- Built with FastAPI, PostgreSQL, Redis, Celery, Qdrant, and MinIO
+- Asynchronous processing pipelines using Celery workers for large-scale background tasks
+- Vector-based candidate–job matching using AI embeddings and Qdrant for semantic retrieval
+- Secure REST APIs with JWT authentication, rate limiting, caching, and Alembic migrations
+- Containerized and orchestrated with Docker Compose
 
 ---
 
@@ -50,8 +69,8 @@ Includes masking, multi-head attention, label smoothing, warmup scheduling, infe
 <p>
   <img src="https://img.shields.io/badge/Python-111111?style=flat&logo=python" />
   <img src="https://img.shields.io/badge/PyTorch-111111?style=flat&logo=pytorch" />
-  <img src="https://img.shields.io/badge/CUDA-111111?style=flat&logo=nvidia" />
-  <img src="https://img.shields.io/badge/Linux-111111?style=flat&logo=linux" />
+  <img src="https://img.shields.io/badge/FastAPI-111111?style=flat&logo=fastapi" />
+  <img src="https://img.shields.io/badge/Docker-111111?style=flat&logo=docker" />
   <img src="https://img.shields.io/badge/Git-111111?style=flat&logo=git" />
 </p>
 
@@ -65,6 +84,7 @@ Includes masking, multi-head attention, label smoothing, warmup scheduling, infe
 <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SHuBhAM71205&layout=compact&hide_border=true&theme=transparent" />
 
 <br/>
+
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=SHuBhAM71205&theme=github-compact&hide_border=true" />
 
 </div>
@@ -74,4 +94,4 @@ Includes masking, multi-head attention, label smoothing, warmup scheduling, infe
 ## Connect
 
 - LinkedIn: https://www.linkedin.com/in/shubham-patel-928132288/
-- Email: sp710812gs@gmial.com
+- Email: sp710812gs@gmail.com
